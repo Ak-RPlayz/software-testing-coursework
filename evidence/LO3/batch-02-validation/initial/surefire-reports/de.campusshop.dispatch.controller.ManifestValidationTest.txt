@@ -1,0 +1,39 @@
+-------------------------------------------------------------------------------
+Test set: de.campusshop.dispatch.controller.ManifestValidationTest
+-------------------------------------------------------------------------------
+Tests run: 32, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 11.06 s <<< FAILURE! -- in de.campusshop.dispatch.controller.ManifestValidationTest
+de.campusshop.dispatch.controller.ManifestValidationTest.rejectsNullManifest -- Time elapsed: 0.031 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<500>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsNullManifest(ManifestValidationTest.java:277)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidCarrierUuid -- Time elapsed: 0.041 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<201>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at de.campusshop.dispatch.controller.ManifestValidationTest.assertRejected(ManifestValidationTest.java:64)
+	at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidCarrierUuid(ManifestValidationTest.java:268)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidManifestUuid -- Time elapsed: 0.043 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<201>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+	at de.campusshop.dispatch.controller.ManifestValidationTest.assertRejected(ManifestValidationTest.java:64)
+	at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidManifestUuid(ManifestValidationTest.java:257)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

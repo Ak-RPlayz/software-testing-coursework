@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: de.campusshop.dispatch.client.RestTariffClientTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.641 s <<< FAILURE! -- in de.campusshop.dispatch.client.RestTariffClientTest
+de.campusshop.dispatch.client.RestTariffClientTest.correctlyMapsSuccessfulTariffResponse -- Time elapsed: 0.032 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+
+expected: "TRF-1"
+ but was: null
+	at de.campusshop.dispatch.client.RestTariffClientTest.correctlyMapsSuccessfulTariffResponse(RestTariffClientTest.java:72)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+

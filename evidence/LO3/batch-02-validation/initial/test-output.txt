@@ -1,0 +1,359 @@
+PS C:\Users\aksha\Desktop\Software Testing\source> .\mvnw.cmd "-Dtest=ManifestValidationTest" test
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------< de.campusshop:dispatch-manifest-hub >-----------------
+[INFO] Building dispatch-manifest-hub cw2
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.13:prepare-agent (prepare-agent) @ dispatch-manifest-hub ---
+[INFO] argLine set to "-javaagent:C:\\Users\\aksha\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.13\\org.jacoco.agent-0.8.13-runtime.jar=destfile=C:\\Users\\aksha\\Desktop\\Software Testing\\source\\target\\jacoco.exec"
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ dispatch-manifest-hub ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ dispatch-manifest-hub ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ dispatch-manifest-hub ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ dispatch-manifest-hub ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 6 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ dispatch-manifest-hub ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running de.campusshop.dispatch.controller.ManifestValidationTest
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+00:08:43.360 INFO  o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [de.campusshop.dispatch.controller.ManifestValidationTest]: ManifestValidationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+00:08:43.839 INFO  o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration de.campusshop.dispatch.DispatchApplication for test class de.campusshop.dispatch.controller.ManifestValidationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+00:08:45.121 INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+00:08:45.282 INFO  d.c.d.c.ManifestValidationTest - Starting ManifestValidationTest using Java 21.0.2 with PID 21680 (started by aksha in C:\Users\aksha\Desktop\Software Testing\source)
+00:08:45.284 INFO  d.c.d.c.ManifestValidationTest - The following 1 profile is active: "inmemory"
+00:08:49.655 INFO  o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+00:08:49.656 INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+00:08:49.674 INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 2 endpoints beneath base path '/actuator'
+00:08:49.693 INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 36 ms
+00:08:49.804 INFO  d.c.d.c.ManifestValidationTest - Started ManifestValidationTest in 5.479 seconds (process running for 8.888)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+00:08:51.992 DEBUG d.c.d.s.ShipmentRegistrationService - REGISTRATION_STARTED manifestNo=3ee7c092-e2ac-4130-886f-e51168c3a52f
+00:08:51.995 DEBUG d.c.d.s.ShipmentRegistrationService - ARCHIVE_COMPLETED shipmentRef=38afb330-4c85-4cad-983f-4607d3c5ff79 bytes=280 elapsedMs=0.0224
+00:08:51.995 DEBUG d.c.d.s.ShipmentRegistrationService - PRICING_COMPLETED shipmentRef=38afb330-4c85-4cad-983f-4607d3c5ff79 rated=1 unrated=0 elapsedMs=0.7431
+00:08:51.999 DEBUG d.c.d.s.ShipmentRegistrationService - INDEX_COMPLETED shipmentRef=38afb330-4c85-4cad-983f-4607d3c5ff79 elapsedMs=0.0156
+00:08:51.999 INFO  d.c.d.s.ShipmentRegistrationService - Registered shipment 38afb330-4c85-4cad-983f-4607d3c5ff79 for manifest 3ee7c092-e2ac-4130-886f-e51168c3a52f
+00:08:51.999 DEBUG d.c.d.s.ShipmentRegistrationService - REGISTRATION_COMPLETED shipmentRef=38afb330-4c85-4cad-983f-4607d3c5ff79 elapsedMs=7.9988
+00:08:52.445 ERROR d.c.d.controller.ProblemReportAdvice - Unexpected failure on POST /dispatch/manifests
+java.lang.IllegalArgumentException: HV000116: The object to be validated must not be null.
+        at org.hibernate.validator.internal.util.Contracts.assertNotNull(Contracts.java:44)
+        at org.hibernate.validator.internal.engine.ValidatorImpl.validate(ValidatorImpl.java:151)
+        at org.springframework.validation.beanvalidation.SpringValidatorAdapter.validate(SpringValidatorAdapter.java:361)
+        at de.campusshop.dispatch.service.ManifestReader.read(ManifestReader.java:34)
+        at de.campusshop.dispatch.controller.ManifestController.register(ManifestController.java:39)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:257)
+        at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+        at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+        at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+        at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+        at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+        at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+        at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+        at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+        at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+        at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+        at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+        at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+        at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+        at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:165)
+        at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:132)
+        at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+        at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+        at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:162)
+        at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:132)
+        at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+        at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+        at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:162)
+        at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:132)
+        at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114)
+        at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+        at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:162)
+        at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:132)
+        at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+        at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+        at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:162)
+        at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:132)
+        at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:201)
+        at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsNullManifest(ManifestValidationTest.java:274)
+        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767)
+        at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+        at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+        at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+        at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+        at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+        at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+        at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+        at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+        at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+        at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+        at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+        at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+        at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+        at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213)
+        at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138)
+        at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+        at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+        at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146)
+        at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144)
+        at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143)
+        at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100)
+        at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+        at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+        at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+        at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+        at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+        at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+        at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+        at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+        at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+        at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+        at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+        at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+        at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56)
+        at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184)
+        at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148)
+        at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122)
+        at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+        at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+        at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+        at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /dispatch/manifests
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"4"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = de.campusshop.dispatch.controller.ManifestController
+           Method = de.campusshop.dispatch.controller.ManifestController#register(byte[])
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = java.lang.IllegalArgumentException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 500
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"errorCode":"INTERNAL_ERROR","detail":"Unexpected server error","occurredAt":"2026-12-04T00:08:52.451568500Z","path":"/dispatch/manifests"}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+00:08:53.400 DEBUG d.c.d.s.ShipmentRegistrationService - REGISTRATION_STARTED manifestNo=1380534f-417c-4d44-9b60-84837f6b5895
+00:08:53.402 DEBUG d.c.d.s.ShipmentRegistrationService - ARCHIVE_COMPLETED shipmentRef=04473736-e33e-4fa5-ab46-50dc9dc5afd6 bytes=251 elapsedMs=0.0116
+00:08:53.402 DEBUG d.c.d.s.ShipmentRegistrationService - PRICING_COMPLETED shipmentRef=04473736-e33e-4fa5-ab46-50dc9dc5afd6 rated=1 unrated=0 elapsedMs=0.2656
+00:08:53.403 DEBUG d.c.d.s.ShipmentRegistrationService - INDEX_COMPLETED shipmentRef=04473736-e33e-4fa5-ab46-50dc9dc5afd6 elapsedMs=0.0058
+00:08:53.403 INFO  d.c.d.s.ShipmentRegistrationService - Registered shipment 04473736-e33e-4fa5-ab46-50dc9dc5afd6 for manifest 1380534f-417c-4d44-9b60-84837f6b5895
+00:08:53.403 DEBUG d.c.d.s.ShipmentRegistrationService - REGISTRATION_COMPLETED shipmentRef=04473736-e33e-4fa5-ab46-50dc9dc5afd6 elapsedMs=3.1826
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /dispatch/manifests
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"251"]
+             Body = {"manifestNo":"1380534f-417c-4d44-9b60-84837f6b5895","carrier":{"carrierId":"not-a-uuid","name":"Test Carrier","contactEmail":"test@example.com"},"dispatchDate":"2026-11-20","originWarehouse":"EDI-01","parcels":[{"tariffCode":"TRF-1","weightKg":2.5}]}
+    Session Attrs = {}
+
+Handler:
+             Type = de.campusshop.dispatch.controller.ManifestController
+           Method = de.campusshop.dispatch.controller.ManifestController#register(byte[])
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 201
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"shipmentRef":"04473736-e33e-4fa5-ab46-50dc9dc5afd6","manifestNo":"1380534f-417c-4d44-9b60-84837f6b5895","carrierId":"not-a-uuid","dispatchDate":"2026-11-20","registeredAt":"2026-12-04T00:08:53.403479Z","state":"REGISTERED","parcelCount":1,"totalCharge":8.25,"manifestKey":"manifests/not-a-uuid/04473736-e33e-4fa5-ab46-50dc9dc5afd6.json","parcels":[{"parcelNo":1,"tariffCode":"TRF-1","serviceName":"Standard","weightKg":2.5,"baseFee":4.50,"pricePerKg":1.20,"fuelSurchargeRate":0.10,"charge":8.25,"rating":"RATED"}]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+00:08:53.451 DEBUG d.c.d.s.ShipmentRegistrationService - REGISTRATION_STARTED manifestNo=not-a-uuid
+00:08:53.452 DEBUG d.c.d.s.ShipmentRegistrationService - ARCHIVE_COMPLETED shipmentRef=595eade8-45fe-4891-b811-87734d8c1566 bytes=251 elapsedMs=0.0084
+00:08:53.453 DEBUG d.c.d.s.ShipmentRegistrationService - PRICING_COMPLETED shipmentRef=595eade8-45fe-4891-b811-87734d8c1566 rated=1 unrated=0 elapsedMs=0.1334
+00:08:53.453 DEBUG d.c.d.s.ShipmentRegistrationService - INDEX_COMPLETED shipmentRef=595eade8-45fe-4891-b811-87734d8c1566 elapsedMs=0.0038
+00:08:53.454 INFO  d.c.d.s.ShipmentRegistrationService - Registered shipment 595eade8-45fe-4891-b811-87734d8c1566 for manifest not-a-uuid
+00:08:53.454 DEBUG d.c.d.s.ShipmentRegistrationService - REGISTRATION_COMPLETED shipmentRef=595eade8-45fe-4891-b811-87734d8c1566 elapsedMs=2.9452
+
+MockHttpServletRequest:
+      HTTP Method = POST
+      Request URI = /dispatch/manifests
+       Parameters = {}
+          Headers = [Content-Type:"application/json;charset=UTF-8", Content-Length:"251"]
+             Body = {"manifestNo":"not-a-uuid","carrier":{"carrierId":"97018db5-6663-446a-961e-c4af4e1d6eab","name":"Test Carrier","contactEmail":"test@example.com"},"dispatchDate":"2026-11-20","originWarehouse":"EDI-01","parcels":[{"tariffCode":"TRF-1","weightKg":2.5}]}
+    Session Attrs = {}
+
+Handler:
+             Type = de.campusshop.dispatch.controller.ManifestController
+           Method = de.campusshop.dispatch.controller.ManifestController#register(byte[])
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 201
+    Error message = null
+          Headers = [Content-Type:"application/json"]
+     Content type = application/json
+             Body = {"shipmentRef":"595eade8-45fe-4891-b811-87734d8c1566","manifestNo":"not-a-uuid","carrierId":"97018db5-6663-446a-961e-c4af4e1d6eab","dispatchDate":"2026-11-20","registeredAt":"2026-12-04T00:08:53.453881Z","state":"REGISTERED","parcelCount":1,"totalCharge":8.25,"manifestKey":"manifests/97018db5-6663-446a-961e-c4af4e1d6eab/595eade8-45fe-4891-b811-87734d8c1566.json","parcels":[{"parcelNo":1,"tariffCode":"TRF-1","serviceName":"Standard","weightKg":2.5,"baseFee":4.50,"pricePerKg":1.20,"fuelSurchargeRate":0.10,"charge":8.25,"rating":"RATED"}]}
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[ERROR] Tests run: 32, Failures: 3, Errors: 0, Skipped: 0, Time elapsed: 11.06 s <<< FAILURE! -- in de.campusshop.dispatch.controller.ManifestValidationTest
+[ERROR] de.campusshop.dispatch.controller.ManifestValidationTest.rejectsNullManifest -- Time elapsed: 0.031 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<500>
+        at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+        at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+        at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+        at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+        at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsNullManifest(ManifestValidationTest.java:277)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidCarrierUuid -- Time elapsed: 0.041 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<201>
+        at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+        at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+        at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+        at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+        at de.campusshop.dispatch.controller.ManifestValidationTest.assertRejected(ManifestValidationTest.java:64)
+        at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidCarrierUuid(ManifestValidationTest.java:268)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidManifestUuid -- Time elapsed: 0.043 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<400> but was:<201>
+        at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:61)
+        at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:128)
+        at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$9(StatusResultMatchers.java:640)
+        at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:214)
+        at de.campusshop.dispatch.controller.ManifestValidationTest.assertRejected(ManifestValidationTest.java:64)
+        at de.campusshop.dispatch.controller.ManifestValidationTest.rejectsInvalidManifestUuid(ManifestValidationTest.java:257)
+        at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+        at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   ManifestValidationTest.rejectsInvalidCarrierUuid:268->assertRejected:64 Status expected:<400> but was:<201>
+[ERROR]   ManifestValidationTest.rejectsInvalidManifestUuid:257->assertRejected:64 Status expected:<400> but was:<201>
+[ERROR]   ManifestValidationTest.rejectsNullManifest:277 Status expected:<400> but was:<500>
+[INFO] 
+[ERROR] Tests run: 32, Failures: 3, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  23.044 s
+[INFO] Finished at: 2026-12-04T00:08:55Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project dispatch-manifest-hub: There are test failures.
+[ERROR] 
+[ERROR] See C:\Users\aksha\Desktop\Software Testing\source\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

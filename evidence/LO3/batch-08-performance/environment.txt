@@ -1,0 +1,9 @@
+Name                                NumberOfCores NumberOfLogicalProcessors
+----                                ------------- -------------------------
+13th Gen Intel(R) Core(TM) i7-1355U            10                        12
+
+TotalPhysicalMemory
+-------------------
+         8279490560
+
+CPUs=12 Memory=3951841280
